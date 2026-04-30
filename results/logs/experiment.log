@@ -1,0 +1,22 @@
+2026-04-18 23:50:46,274 | INFO | Starting DNA-PQC-Light reproducible experiment run
+2026-04-18 23:50:46,281 | INFO | Benchmarking algorithm: dna_pqc_light
+2026-04-18 23:52:15,286 | INFO | Starting DNA-PQC-Light reproducible experiment run
+2026-04-18 23:52:15,286 | INFO | Benchmarking algorithm: dna_pqc_light
+2026-04-18 23:52:15,352 | INFO | Benchmarking algorithm: dna_only
+2026-04-18 23:52:15,402 | INFO | Benchmarking algorithm: mlwe_only
+2026-04-18 23:52:15,426 | INFO | Benchmarking algorithm: speck64_128
+2026-04-18 23:52:15,469 | INFO | Benchmarking algorithm: pqc_xor_hybrid
+2026-04-18 23:52:15,486 | INFO | Benchmarking algorithm: ascon128
+2026-04-18 23:52:23,309 | INFO | Experiment run completed.
+2026-04-18 23:55:02,553 | INFO | Starting DNA-PQC-Light reproducible experiment run
+2026-04-18 23:55:02,553 | INFO | Fast mode enabled: reducing workload from 1000 blocks x 10 repeats to 200 blocks x 3 repeats
+2026-04-18 23:55:02,561 | INFO | Benchmarking algorithm: dna_pqc_light
+2026-04-18 23:56:06,851 | INFO | Starting DNA-PQC-Light reproducible experiment run
+2026-04-18 23:56:06,851 | INFO | Fast mode enabled: reducing workload from 1000 blocks x 10 repeats to 200 blocks x 3 repeats
+2026-04-18 23:56:06,871 | INFO | Benchmarking algorithm: dna_pqc_light
+2026-04-18 23:56:07,522 | INFO | Benchmarking algorithm: dna_only
+2026-04-18 23:56:08,028 | INFO | Benchmarking algorithm: mlwe_only
+2026-04-18 23:56:08,178 | INFO | Benchmarking algorithm: speck64_128
+2026-04-18 23:56:08,746 | INFO | Benchmarking algorithm: pqc_xor_hybrid
+2026-04-18 23:56:09,035 | INFO | Benchmarking algorithm: ascon128
+2026-04-18 23:56:22,805 | INFO | Experiment run completed.

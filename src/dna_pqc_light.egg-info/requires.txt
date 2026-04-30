@@ -1,0 +1,10 @@
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+PyYAML>=6.0
+scipy>=1.13
+ascon>=0.0.9
+
+[dev]
+pytest>=8.2
+pytest-cov>=5.0

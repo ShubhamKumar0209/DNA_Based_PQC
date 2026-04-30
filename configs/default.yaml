@@ -1,0 +1,26 @@
+seed: 42
+n_blocks: 1000
+repeats: 10
+block_bytes: 16
+output:
+  raw_dir: data/raw
+  figures_dir: results/figures
+  tables_dir: results/tables
+  logs_dir: results/logs
+  report_path: report/final_report.md
+experiment:
+  fast_mode: true
+  power_watts:
+    dna_pqc_light: 0.12
+    dna_only: 0.10
+    mlwe_only: 0.11
+    speck64_128: 0.09
+    ascon128: 0.09
+    pqc_xor_hybrid: 0.11
+  confidence_level: 0.95
+  bootstrap_samples: 1000
+  linear_probability_bit_sample: 32
+  differential_trials: 512
+  avalanche_trials: 512
+  key_sensitivity_trials: 512
+  include_ascon: true

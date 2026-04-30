@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "n_blocks_requested": 1000,
+  "repeats_requested": 10,
+  "n_blocks_effective": 200,
+  "repeats_effective": 3,
+  "block_bytes": 16,
+  "kem_scheme_full": "MLWE-Educational",
+  "kem_mode_full": "educational",
+  "disclosures": [],
+  "notes": [
+    "All metrics in tables are computed from executed code in this run.",
+    "Energy values are estimates derived from runtime and configured power assumptions.",
+    "Hardware microcontroller measurements are not directly measured in this Python artifact."
+  ]
+}

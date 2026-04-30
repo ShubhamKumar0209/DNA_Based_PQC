@@ -1,0 +1,2 @@
+[console_scripts]
+dnapqc = dnapqc.cli:main
